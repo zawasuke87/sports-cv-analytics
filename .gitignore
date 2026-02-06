@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# AI Models & Data (ここが重要！)
+*.pt
+data/*.mp4
+data/*.gif
+runs/
+
+# Environments
+.venv/
+env/
